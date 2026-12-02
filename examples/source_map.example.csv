@@ -1,0 +1,8 @@
+path,label,source,group,id,split,box
+pbc/basophil/example-0001.png,basophil,pbc,subject-0001,ex-0001,,
+pbc/eosinophil/example-0002.png,eosinophil,pbc,subject-0002,ex-0002,,
+pbc/lymphocyte/example-0003.png,lymphocyte,pbc,subject-0003,ex-0003,,
+pbc/monocyte/example-0004.png,monocyte,pbc,subject-0004,ex-0004,,
+pbc/neutrophil/example-0005.png,neutrophil,pbc,subject-0005,ex-0005,,
+raabin/basophil/example-0006.png,basophil,raabin,slide-0001,ex-0006,,120 85 340 300
+raabin/neutrophil/example-0007.png,neutrophil,raabin,slide-0001,ex-0007,,210 140 430 360

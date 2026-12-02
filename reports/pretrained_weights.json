@@ -1,0 +1,69 @@
+{
+  "python": "3.11.9",
+  "torch": "2.1.2+cpu",
+  "timm": "1.0.15",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "encoders": {
+    "swin": {
+      "status": "ok",
+      "feature_shape": [
+        2,
+        1024
+      ],
+      "finite": true,
+      "parameters": 86743224,
+      "source": "torchvision",
+      "weights": "Swin_B_Weights.IMAGENET1K_V1",
+      "url": "https://download.pytorch.org/models/swin_b-68c6b09e.pth",
+      "file": "swin_b-68c6b09e.pth",
+      "sha256": "68c6b09e73c66f27db19af59df563497fac4fc7889e42d82a0858b32c451a893",
+      "seconds": 76.9
+    },
+    "dinov2": {
+      "status": "ok",
+      "feature_shape": [
+        2,
+        768
+      ],
+      "finite": true,
+      "parameters": 85724928,
+      "source": "timm/huggingface",
+      "model": "vit_base_patch14_dinov2.lvd142m",
+      "repo": "timm/vit_base_patch14_dinov2.lvd142m",
+      "revision": "4685c99dabffe5affac90bd99dbffd25801ae58d",
+      "file": "model.safetensors",
+      "sha256": "55cbb5d887b336d430e649c277b85a1429e724871f9d02ac16203235886d8c7b",
+      "seconds": 6.9
+    },
+    "densenet121": {
+      "status": "ok",
+      "feature_shape": [
+        2,
+        1024
+      ],
+      "finite": true,
+      "parameters": 6953856,
+      "source": "torchvision",
+      "weights": "DenseNet121_Weights.IMAGENET1K_V1",
+      "url": "https://download.pytorch.org/models/densenet121-a639ec97.pth",
+      "file": "densenet121-a639ec97.pth",
+      "sha256": "a639ec97d7c33b07ae66f0b5fb7d0192f95a3b11b7576c66c0126c2a727c4395",
+      "seconds": 1.1
+    },
+    "mobilenetv3": {
+      "status": "ok",
+      "feature_shape": [
+        2,
+        960
+      ],
+      "finite": true,
+      "parameters": 2971952,
+      "source": "torchvision",
+      "weights": "MobileNet_V3_Large_Weights.IMAGENET1K_V2",
+      "url": "https://download.pytorch.org/models/mobilenet_v3_large-5c1a4163.pth",
+      "file": "mobilenet_v3_large-5c1a4163.pth",
+      "sha256": "5c1a416349c4cf298f2a6a5e2600ed0ee55e604713578f5e74e6bc8bcaef7997",
+      "seconds": 0.6
+    }
+  }
+}

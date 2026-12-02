@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "Please cite the research article if you use this reconstruction."
+title: "WBC Attention Fusion paper-based reconstruction"
+type: software
+authors:
+  - name: "shehan2020 repository maintainers"
+preferred-citation:
+  type: article
+  title: "Attention guided hybrid fusion of MobileNetV3 DenseNet121 and DINOv2 for five class white blood cell classification"
+  authors:
+    - given-names: "Md Sazzad Hossain"
+      family-names: "Shehan"
+    - given-names: "Mazharul"
+      family-names: "Islam"
+    - given-names: "Abdur"
+      family-names: "Rahim"
+    - given-names: "Mukther"
+      family-names: "Uddin"
+    - given-names: "Md Mizanur"
+      family-names: "Rahman"
+    - given-names: "Md Sumon"
+      family-names: "Rana"
+    - given-names: "Md Azharul"
+      family-names: "Islam"
+    - given-names: "Mohammed Majid"
+      family-names: "Bakhsh"
+    - given-names: "Maria"
+      family-names: "Kabtia"
+    - given-names: "Dinar Ibn"
+      family-names: "Raihan"
+  journal: "Discover Analytics"
+  year: 2026
+  volume: 4
+  start: "37"
+  doi: "10.1007/s44257-026-00086-1"
